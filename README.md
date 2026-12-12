@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hey, I'm ixixoid 👋
+# Hey, I'm VEYRIX 👋
 
 ### Student · Vibe Coder · AI Builder
 
