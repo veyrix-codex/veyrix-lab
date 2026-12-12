@@ -1,16 +1,63 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**ixixoid-lab/ixixoid-lab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hey, I'm ixixoid 👋
 
-Here are some ideas to get you started:
+### Student · Vibe Coder · AI Builder
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Building products, exploring AI, and turning ideas into startups.**
+
+![Vibe Coding](https://img.shields.io/badge/VIBE_CODING-8B5CF6?style=for-the-badge)
+![AI Builder](https://img.shields.io/badge/AI_BUILDER-2563EB?style=for-the-badge)
+![Startup Projects](https://img.shields.io/badge/STARTUP_PROJECTS-18181B?style=for-the-badge)
+
+</div>
+
+---
+
+## ⚡ About me
+
+I'm a school student based in Moscow, interested in artificial intelligence, technology, and entrepreneurship.
+
+I don't know programming languages yet. Instead, I'm exploring software development through **vibe coding** and AI-assisted tools, learning how to turn ideas into working products along the way.
+
+I'm especially interested in building startups, designing digital experiences, and experimenting with new technologies.
+
+## 🚀 Currently building
+
+| Project | Description | Status |
+| :--- | :--- | :--- |
+| **◈ MeshFlow** | An AI-powered educational Telegram Mini App designed to help students understand assignments and organize their learning. | In development |
+
+## 🛠️ My toolkit
+
+<div align="left">
+
+![ChatGPT](https://img.shields.io/badge/ChatGPT-101820?style=for-the-badge&logo=openai&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge)
+![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)
+
+</div>
+
+These are the tools I use to explore, prototype, and build — not a list of programming languages I've mastered.
+
+## 🎯 My goals
+
+- Build useful digital products from scratch.
+- Launch and grow my first startup.
+- Learn the fundamentals of software development.
+- Explore what AI-assisted development can achieve.
+- Keep experimenting, improving, and shipping.
+
+---
+
+<div align="center">
+
+### From an idea to a real product.
+
+*Curiosity first. Learn by building.*
+
+![Learning](https://img.shields.io/badge/ALWAYS_LEARNING-8B5CF6?style=flat-square)
+![Building](https://img.shields.io/badge/BUILDING_PROJECTS-2563EB?style=flat-square)
+
+</div>
