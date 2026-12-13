@@ -22,11 +22,7 @@ I don't know programming languages yet. Instead, I'm exploring software developm
 
 I'm especially interested in building startups, designing digital experiences, and experimenting with new technologies.
 
-## 🚀 Currently building
-
-| Project | Description | Status |
-| :--- | :--- | :--- |
-| **◈ MeshFlow** | An AI-powered educational Telegram Mini App designed to help students understand assignments and organize their learning. | In development |
+## 🚀 Projects: ???
 
 ## 🛠️ My toolkit
 
