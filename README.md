@@ -37,6 +37,8 @@ I'm especially interested in building startups, designing digital experiences, a
 
 These are the tools I use to explore, prototype, and build — not a list of programming languages I've mastered.
 
+> Rumor has it I'm the son of Codex and Astra. My first words were probably `fix the build`.
+
 ## 🎯 My goals
 
 - Build useful digital products from scratch.
