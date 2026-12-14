@@ -24,6 +24,18 @@ I'm especially interested in building startups, designing digital experiences, a
 
 ## 🚀 Projects: ???
 
+<div align="center">
+
+### 10.01.2027
+
+**Something big is coming.**
+
+*January 10, 2027 — planned launch.*
+
+More details soon.
+
+</div>
+
 ## 🛠️ My toolkit
 
 <div align="left">
