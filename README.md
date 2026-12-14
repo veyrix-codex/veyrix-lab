@@ -4,6 +4,8 @@
 
 ### Student · Vibe Coder · AI Builder
 
+<img alt="Building products. Exploring AI. Turning ideas into startups." src="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;size=19&amp;duration=3000&amp;pause=1200&amp;color=A78BFA&amp;center=true&amp;vCenter=true&amp;width=520&amp;lines=Building+products;Exploring+AI;Turning+ideas+into+startups" />
+
 **Building products, exploring AI, and turning ideas into startups.**
 
 ![Vibe Coding](https://img.shields.io/badge/VIBE_CODING-8B5CF6?style=for-the-badge)
@@ -35,6 +37,22 @@ I'm especially interested in building startups, designing digital experiences, a
 More details soon.
 
 </div>
+
+## 📊 GitHub activity
+
+<div align="center">
+
+<img width="49%" alt="VEYRIX GitHub stats" src="https://github-readme-stats-fast.vercel.app/api?username=veyrix-lab&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true" />
+<img width="49%" alt="VEYRIX contribution streak" src="https://streak-stats.demolab.com/?user=veyrix-lab&amp;theme=tokyonight&amp;hide_border=true" />
+
+</div>
+
+### 🐍 Contribution animation
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/veyrix-lab/veyrix-lab/output/snake-dark.svg" />
+  <img alt="Animated snake traversing my GitHub contribution calendar" src="https://raw.githubusercontent.com/veyrix-lab/veyrix-lab/output/snake.svg" width="100%" />
+</picture>
 
 ## 🛠️ My toolkit
 
