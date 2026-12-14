@@ -47,12 +47,13 @@ More details soon.
 
 </div>
 
-### 🐍 Contribution animation
+### ⚡ VEYRIX AI CORE
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/veyrix-lab/veyrix-lab/output/snake-dark.svg" />
-  <img alt="Animated snake traversing my GitHub contribution calendar" src="https://raw.githubusercontent.com/veyrix-lab/veyrix-lab/output/snake.svg" width="100%" />
-</picture>
+<div align="center">
+
+<img src="./assets/ai-core.svg" width="100%" alt="Spinning ChatGPT core and Codex vibecoding meter breaking the 100 percent limit in a burst of particles. Fictional animation." />
+
+</div>
 
 ## 🛠️ My toolkit
 
