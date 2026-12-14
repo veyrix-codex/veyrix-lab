@@ -38,14 +38,24 @@ More details soon.
 
 </div>
 
-## 📊 GitHub activity
+## 🧪 VEYRIX Engineering Diagnostics
 
-<div align="center">
+> I barely know the syntax. Somehow, I'm already designing entire platforms.
 
-<img width="49%" alt="VEYRIX GitHub stats" src="https://github-readme-stats-fast.vercel.app/api?username=veyrix-lab&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true" />
-<img width="49%" alt="VEYRIX contribution streak" src="https://streak-stats.demolab.com/?user=veyrix-lab&amp;theme=tokyonight&amp;hide_border=true" />
+```text
+PROGRAMMING KNOWLEDGE   [█░░░░░░░░░]  still loading...
+PROJECT AMBITION        [██████████]  exceeds hardware limits
+CODEX DEPENDENCY        [██████████]  critical infrastructure
+BUG FIXES               [██████████]  one down, three unlocked
+STARTUP IDEAS           [██████████]  scope creep detected
+DOCUMENTATION           [██░░░░░░░░]  allegedly exists
 
-</div>
+STATUS:   BUILDING ANYWAY
+```
+
+**My development cycle:** have an idea → ask Codex → build an entire platform → discover a bug → repeat.
+
+*Unofficial diagnostics. All metrics are satire, not actual usage statistics.*
 
 ### ⚡ VEYRIX AI CORE
 
