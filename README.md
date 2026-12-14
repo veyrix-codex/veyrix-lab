@@ -38,20 +38,13 @@ More details soon.
 
 </div>
 
-## Scope creep as a service
+## 🎬 The MVP Incident
 
-```console
-$ learn-to-code
-> Chapter 1: Hello, world!
+<div align="center">
 
-$ build-a-small-bot
-> Initializing an entire platform...
-> Codex: This was supposed to be a small project.
+<img src="./assets/mvp-incident.svg" width="100%" alt="Animated comic: VEYRIX asks Codex for a tiny Telegram bot, adds six features, accidentally starts a startup, and asks to launch tomorrow." />
 
-$ add-one-more-feature
-```
-
-**Still on chapter one. Already planning the launch.**
+</div>
 
 ### ⚡ VEYRIX AI CORE
 
