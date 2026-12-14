@@ -42,7 +42,7 @@ More details soon.
 
 <div align="center">
 
-<img src="./assets/mvp-incident-v2.svg" width="100%" alt="Animated comic: VEYRIX loves borrowing APIs, adds six features, and Codex reminds him to check the license." />
+<img src="./assets/mvp-incident-v3.svg" width="100%" alt="Animated comic: VEYRIX asks Codex for a tiny Telegram bot and accidentally builds a startup." />
 
 </div>
 
@@ -68,8 +68,6 @@ More details soon.
 These are the tools I use to explore, prototype, and build — not a list of programming languages I've mastered.
 
 > Rumor has it I'm the son of Codex and Astra. My first words were probably `fix the build`.
-
-> My favorite hobby is "borrowing" other developers' APIs. Your API? You mean **our API**. (License permitting, obviously.)
 
 ## 🎯 My goals
 
