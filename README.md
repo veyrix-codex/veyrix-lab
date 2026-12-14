@@ -38,24 +38,20 @@ More details soon.
 
 </div>
 
-## 🧪 VEYRIX Engineering Diagnostics
+## Scope creep as a service
 
-> I barely know the syntax. Somehow, I'm already designing entire platforms.
+```console
+$ learn-to-code
+> Chapter 1: Hello, world!
 
-```text
-PROGRAMMING KNOWLEDGE   [█░░░░░░░░░]  still loading...
-PROJECT AMBITION        [██████████]  exceeds hardware limits
-CODEX DEPENDENCY        [██████████]  critical infrastructure
-BUG FIXES               [██████████]  one down, three unlocked
-STARTUP IDEAS           [██████████]  scope creep detected
-DOCUMENTATION           [██░░░░░░░░]  allegedly exists
+$ build-a-small-bot
+> Initializing an entire platform...
+> Codex: This was supposed to be a small project.
 
-STATUS:   BUILDING ANYWAY
+$ add-one-more-feature
 ```
 
-**My development cycle:** have an idea → ask Codex → build an entire platform → discover a bug → repeat.
-
-*Unofficial diagnostics. All metrics are satire, not actual usage statistics.*
+**Still on chapter one. Already planning the launch.**
 
 ### ⚡ VEYRIX AI CORE
 
