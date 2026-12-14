@@ -69,6 +69,8 @@ These are the tools I use to explore, prototype, and build — not a list of pro
 
 > Rumor has it I'm the son of Codex and Astra. My first words were probably `fix the build`.
 
+> My favorite hobby is "borrowing" other developers' APIs. Your API? You mean **our API**. (License permitting, obviously.)
+
 ## 🎯 My goals
 
 - Build useful digital products from scratch.
