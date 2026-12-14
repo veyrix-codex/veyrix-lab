@@ -42,7 +42,7 @@ More details soon.
 
 <div align="center">
 
-<img src="./assets/mvp-incident.svg" width="100%" alt="Animated comic: VEYRIX asks Codex for a tiny Telegram bot, adds six features, accidentally starts a startup, and asks to launch tomorrow." />
+<img src="./assets/mvp-incident-v2.svg" width="100%" alt="Animated comic: VEYRIX loves borrowing APIs, adds six features, and Codex reminds him to check the license." />
 
 </div>
 
