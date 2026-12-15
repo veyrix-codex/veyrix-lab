@@ -38,19 +38,9 @@ More details soon.
 
 </div>
 
-## 🎬 The MVP Incident
-
 <div align="center">
 
-<img src="./assets/mvp-incident-v3.svg" width="100%" alt="Animated comic: VEYRIX asks Codex for a tiny Telegram bot and accidentally builds a startup." />
-
-</div>
-
-### ⚡ VEYRIX AI CORE
-
-<div align="center">
-
-<img src="./assets/ai-core.svg" width="100%" alt="Spinning ChatGPT core and Codex vibecoding meter breaking the 100 percent limit in a burst of particles. Fictional animation." />
+<img src="./assets/chatgpt-spin.svg" width="140" height="140" alt="Rotating ChatGPT logo" />
 
 </div>
 
