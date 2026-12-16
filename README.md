@@ -61,6 +61,8 @@ These are the tools I use to explore, prototype, and build — not a list of pro
 
 > Rumor has it I'm the son of Codex and Astra. My first words were probably `fix the build`.
 
+> **Astra 6.3 supremacy.** Nothing beats Astra 6.3. Not even Fable 5.2. Source: my completely unbiased opinion. :)
+
 ## 🎯 My goals
 
 - Build useful digital products from scratch.
