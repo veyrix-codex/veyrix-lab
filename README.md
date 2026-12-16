@@ -41,6 +41,8 @@ More details soon.
 <div align="center">
 
 <img src="./assets/chatgpt-spin.svg" width="140" height="140" alt="Rotating ChatGPT logo" />
+&nbsp;&nbsp;
+<img src="./assets/anti-claude-action.svg" width="140" height="140" alt="Anti Claude Action sticker" />
 
 </div>
 
