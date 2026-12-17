@@ -83,3 +83,5 @@ These are the tools I use to explore, prototype, and build — not a list of pro
 ![Building](https://img.shields.io/badge/BUILDING_PROJECTS-2563EB?style=flat-square)
 
 </div>
+
+<!-- Temporary README formatting check -->
